@@ -1,6 +1,6 @@
 ### Brocode Customizations
 
-##1. Multi-Store Management
+## 1. Multi-Store Management
 
 Stores are represented using ERPNext Warehouses
 
@@ -8,7 +8,8 @@ Supports multiple stores within a single company
 
 Each store maintains independent stock using core ERPNext inventory
 
-##2. Role-Based Access Control
+
+## 2. Role-Based Access Control
 
 System supports the following roles:
 
@@ -26,7 +27,8 @@ Access is enforced using User Permissions, not UI-level filtering
 
 Users can access only the stores explicitly assigned to them
 
-##3. Store Request Management
+
+## 3. Store Request Management
 
 Custom Store Request DocType introduced to manage item/asset requests
 
@@ -52,7 +54,7 @@ Workflow transitions are role-restricted
 
 Approval is mandatory before stock movement
 
-##5. ERPNext Stock Integration
+## 5. ERPNext Stock Integration
 
 Approved Store Requests automatically generate Stock Entry
 
@@ -62,7 +64,7 @@ Stock Entry is linked back to the originating Store Request
 
 Prevents duplicate or unauthorized stock issuance
 
-##6. Data Isolation & Security
+## 6. Data Isolation & Security
 
 Cross-store visibility is prevented using backend permission checks
 
@@ -72,7 +74,7 @@ L2 users see requests within their permitted stores
 
 Admin Executive has unrestricted access
 
-##7. Cancellation Handling
+## 7. Cancellation Handling
 
 Store Requests cannot be cancelled if a Stock Entry exists
 
