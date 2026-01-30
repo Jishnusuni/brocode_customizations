@@ -88,7 +88,12 @@ You can install this app using the [bench](https://github.com/frappe/bench) CLI:
 
 ```bash
 cd $PATH_TO_YOUR_BENCH
+
 bench get-app erpnext
 bench get-app https://github.com/Jishnusuni/brocode_customizations.git --branch develop
-bench install-app brocode_customizations
+
+bench --site <your-site-name> install-app erpnext
+bench --site <your-site-name> install-app brocode_customizations
+
+bench --site <your-site-name> migrate
 ```
