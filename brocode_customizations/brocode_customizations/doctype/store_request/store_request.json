@@ -10,7 +10,6 @@
   "warehouse",
   "items",
   "amended_from",
-  "issued_to",
   "stock_entry"
  ],
  "fields": [
@@ -47,12 +46,6 @@
    "search_index": 1
   },
   {
-   "fieldname": "issued_to",
-   "fieldtype": "Link",
-   "label": "Issued To",
-   "options": "User"
-  },
-  {
    "allow_on_submit": 1,
    "fieldname": "stock_entry",
    "fieldtype": "Link",
@@ -65,7 +58,7 @@
  "index_web_pages_for_search": 1,
  "is_submittable": 1,
  "links": [],
- "modified": "2026-01-29 12:34:43.948302",
+ "modified": "2026-01-29 22:08:23.087609",
  "modified_by": "Administrator",
  "module": "Brocode Customizations",
  "name": "Store Request",

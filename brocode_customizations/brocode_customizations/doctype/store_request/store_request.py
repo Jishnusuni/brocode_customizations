@@ -8,7 +8,15 @@ from frappe.model.document import Document
 
 class StoreRequest(Document):
 
-    def on_update(self):
+    def before_cancel(self):
+        # Prevent cancellation if Stock Entry exists
+        if self.stock_entry:
+            frappe.throw(
+                "Cannot cancel Store Request as Stock Entry {0} exists."
+                .format(self.stock_entry)
+            )
+
+    def on_update_after_submit(self):
         # Trigger only when workflow_state becomes Approved
         if self.workflow_state == "Approved" and not self.stock_entry:
             self.create_stock_entry()
@@ -30,5 +38,5 @@ class StoreRequest(Document):
         # Link Stock Entry and move workflow forward
         self.db_set({
             "stock_entry": stock_entry.name,
-            # "workflow_state": "Issued"
+            "workflow_state": "Issued"
         })

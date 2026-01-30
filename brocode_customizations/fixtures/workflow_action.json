@@ -1,0 +1,425 @@
+[
+ {
+  "completed_by": null,
+  "completed_by_role": null,
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-29 18:42:10.991380",
+  "name": "7lerdjpaii",
+  "permitted_roles": [
+   {
+    "parent": "7lerdjpaii",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "All"
+   }
+  ],
+  "reference_doctype": "Store Request",
+  "reference_name": "7lcvk1js3r",
+  "status": "Open",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "Group Store Manager",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-30 08:49:18.627262",
+  "name": "o12et8ejak",
+  "permitted_roles": [
+   {
+    "parent": "o12et8ejak",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Group Store Manager"
+   },
+   {
+    "parent": "o12et8ejak",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Store Manager"
+   }
+  ],
+  "reference_doctype": "Store Request",
+  "reference_name": "7lcvk1js3r",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Submitted"
+ },
+ {
+  "completed_by": null,
+  "completed_by_role": null,
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-30 08:49:22.310963",
+  "name": "o27nqc759b",
+  "permitted_roles": [
+   {
+    "parent": "o27nqc759b",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Admin Executive"
+   }
+  ],
+  "reference_doctype": "Store Request",
+  "reference_name": "7lcvk1js3r",
+  "status": "Open",
+  "user": null,
+  "workflow_state": "Approved"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "L1 User",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-30 08:51:02.330240",
+  "name": "p1fhee59i3",
+  "permitted_roles": [
+   {
+    "parent": "p1fhee59i3",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "L2 User"
+   },
+   {
+    "parent": "p1fhee59i3",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "L1 User"
+   }
+  ],
+  "reference_doctype": "Store Request",
+  "reference_name": "p1d5ljrqvt",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "Group Store Manager",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-30 08:51:04.453190",
+  "name": "p24hpppsun",
+  "permitted_roles": [
+   {
+    "parent": "p24hpppsun",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Store Manager"
+   },
+   {
+    "parent": "p24hpppsun",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Group Store Manager"
+   }
+  ],
+  "reference_doctype": "Store Request",
+  "reference_name": "p1d5ljrqvt",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Submitted"
+ },
+ {
+  "completed_by": null,
+  "completed_by_role": null,
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-30 08:51:09.110821",
+  "name": "p3j2v477ve",
+  "permitted_roles": [
+   {
+    "parent": "p3j2v477ve",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Admin Executive"
+   }
+  ],
+  "reference_doctype": "Store Request",
+  "reference_name": "p1d5ljrqvt",
+  "status": "Open",
+  "user": null,
+  "workflow_state": "Approved"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "L1 User",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-30 08:52:49.418705",
+  "name": "q2uvblk46n",
+  "permitted_roles": [
+   {
+    "parent": "q2uvblk46n",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "L2 User"
+   },
+   {
+    "parent": "q2uvblk46n",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "L1 User"
+   }
+  ],
+  "reference_doctype": "Store Request",
+  "reference_name": "q2t7gq2jn9",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "Group Store Manager",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-30 08:52:53.935579",
+  "name": "q4btsoh7t0",
+  "permitted_roles": [
+   {
+    "parent": "q4btsoh7t0",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Store Manager"
+   },
+   {
+    "parent": "q4btsoh7t0",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Group Store Manager"
+   }
+  ],
+  "reference_doctype": "Store Request",
+  "reference_name": "q2t7gq2jn9",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Submitted"
+ },
+ {
+  "completed_by": null,
+  "completed_by_role": null,
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-30 08:53:00.924629",
+  "name": "q6h7tepaqi",
+  "permitted_roles": [
+   {
+    "parent": "q6h7tepaqi",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Admin Executive"
+   }
+  ],
+  "reference_doctype": "Store Request",
+  "reference_name": "q2t7gq2jn9",
+  "status": "Open",
+  "user": null,
+  "workflow_state": "Approved"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "L1 User",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-30 08:54:09.650959",
+  "name": "qs07nheet6",
+  "permitted_roles": [
+   {
+    "parent": "qs07nheet6",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "L2 User"
+   },
+   {
+    "parent": "qs07nheet6",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "L1 User"
+   }
+  ],
+  "reference_doctype": "Store Request",
+  "reference_name": "qru151s7da",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "Group Store Manager",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-30 08:54:12.171331",
+  "name": "qsp5prlj6b",
+  "permitted_roles": [
+   {
+    "parent": "qsp5prlj6b",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Group Store Manager"
+   },
+   {
+    "parent": "qsp5prlj6b",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Store Manager"
+   }
+  ],
+  "reference_doctype": "Store Request",
+  "reference_name": "qru151s7da",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Submitted"
+ },
+ {
+  "completed_by": null,
+  "completed_by_role": null,
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-30 08:54:13.895800",
+  "name": "qtbef4sn4g",
+  "permitted_roles": [
+   {
+    "parent": "qtbef4sn4g",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Admin Executive"
+   }
+  ],
+  "reference_doctype": "Store Request",
+  "reference_name": "qru151s7da",
+  "status": "Open",
+  "user": null,
+  "workflow_state": "Approved"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "L1 User",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-30 08:54:51.360475",
+  "name": "r9153msk8f",
+  "permitted_roles": [
+   {
+    "parent": "r9153msk8f",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "L2 User"
+   },
+   {
+    "parent": "r9153msk8f",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "L1 User"
+   }
+  ],
+  "reference_doctype": "Store Request",
+  "reference_name": "r90osbrg6b",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "Group Store Manager",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-30 08:54:56.449810",
+  "name": "raklr793mt",
+  "permitted_roles": [
+   {
+    "parent": "raklr793mt",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Store Manager"
+   },
+   {
+    "parent": "raklr793mt",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Group Store Manager"
+   }
+  ],
+  "reference_doctype": "Store Request",
+  "reference_name": "r90osbrg6b",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Submitted"
+ },
+ {
+  "completed_by": null,
+  "completed_by_role": null,
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-30 08:55:03.296189",
+  "name": "rcp0c3qgjg",
+  "permitted_roles": [
+   {
+    "parent": "rcp0c3qgjg",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Admin Executive"
+   }
+  ],
+  "reference_doctype": "Store Request",
+  "reference_name": "r90osbrg6b",
+  "status": "Open",
+  "user": null,
+  "workflow_state": "Approved"
+ },
+ {
+  "completed_by": "Administrator",
+  "completed_by_role": "L1 User",
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-30 08:57:47.723379",
+  "name": "t051qljbh9",
+  "permitted_roles": [
+   {
+    "parent": "t051qljbh9",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "L2 User"
+   },
+   {
+    "parent": "t051qljbh9",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "L1 User"
+   }
+  ],
+  "reference_doctype": "Store Request",
+  "reference_name": "t02ib3j9s5",
+  "status": "Completed",
+  "user": null,
+  "workflow_state": "Draft"
+ },
+ {
+  "completed_by": null,
+  "completed_by_role": null,
+  "docstatus": 0,
+  "doctype": "Workflow Action",
+  "modified": "2026-01-30 08:57:51.368404",
+  "name": "t19i6n2k1l",
+  "permitted_roles": [
+   {
+    "parent": "t19i6n2k1l",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Store Manager"
+   },
+   {
+    "parent": "t19i6n2k1l",
+    "parentfield": "permitted_roles",
+    "parenttype": "Workflow Action",
+    "role": "Group Store Manager"
+   }
+  ],
+  "reference_doctype": "Store Request",
+  "reference_name": "t02ib3j9s5",
+  "status": "Open",
+  "user": null,
+  "workflow_state": "Submitted"
+ }
+]
